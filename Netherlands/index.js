@@ -21,7 +21,7 @@
         code: 'NLD',
         country: 'NL',
         description: t('description'),
-        population: 17900000,
+        population: 18130208,
         initialViewState: { zoom: 7, latitude: 52.1, longitude: 5.4, bearing: 0 }
     });
 
