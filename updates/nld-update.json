@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "versions": [
+    {
+      "version": "1.0.0",
+      "game_version": ">=1.0.0",
+      "date": "2026-12-15",
+      "changelog": "Initial release.",
+      "download": "https://github.com/pierreggt/subwaybuilder-maps-countries/releases/download/nld-v1.0.0/netherlands_v1.0.0.zip",
+      "sha256": "26bcd4e26c141b2dbd618ddb4372f9b31ca19225f4e9f199f5c5e4e5a06dff2b"
+    }
+  ]
+}
