@@ -1,0 +1,9 @@
+{
+    "id": "com.pierreggt.netherlands",
+    "name": "Netherlands",
+    "description": "Carte de l'ensemble des Pays-Bas (partie europeenne -- Amsterdam, Rotterdam, La Haye, Utrecht, Eindhoven, Groningue, Tilburg, Almere, Breda, Nimegue, Maastricht...). Construite a partir de la grille de population CBS Vierkantstatistieken 100m, du registre batiments BAG, des donnees d'emploi LISA, et de la matrice de trajets domicile-travail CBS.",
+    "version": "1.0.0",
+    "author": { "name": "pierreggt" },
+    "main": "index.js",
+    "dependencies": { "subway-builder": ">=1.0.0" }
+}
